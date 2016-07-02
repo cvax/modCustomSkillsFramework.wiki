@@ -10,3 +10,4 @@
   6. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
   7. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
 * [Console Commands](/cvax/modCustomSkillsFramework/wiki/Console-Commands)
+* [Change Log](/cvax/modCustomSkillsFramework/wiki/Change-Log)
