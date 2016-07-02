@@ -1,0 +1,10 @@
+* [Introduction](/cvax/modCustomSkillsFramework/wiki)
+* [Development Process](/cvax/modCustomSkillsFramework/wiki/Development-Process)
+  1. [geralt_skills.xml](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml)
+  2. [Custom icons](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-2-custom-icons)
+  3. [Cooking with Mod Kit](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
+  4. [Mod menu XML](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
+  5. [String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
+  6. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
+  7. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
+
