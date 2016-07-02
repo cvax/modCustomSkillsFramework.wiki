@@ -5,10 +5,8 @@ geralt_skills.xml is where you will provide your new custom skill's definition f
 ### Uncooked XML location
 
 To get to this file you will need to first follow the official [CDPR Mod Kit instructions](http://www.nexusmods.com/witcher3/news/12625/?) on uncooking the game. There will be two geralt_skills.xml and you will need to modify both of them.
-
-````gameplay\abilities\geralt_skills.xml````
-
-````gameplay\abilities_plus\geralt_skills.xml````
+- ```gameplay\abilities\geralt_skills.xml```
+- ```gameplay\abilities_plus\geralt_skills.xml```
 
 
 
