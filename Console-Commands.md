@@ -1,5 +1,3 @@
-# Console Commands
-
 Custom Skills Framework provides some console commands for debugging and fixing your skill tree in the event of failure.
 
 

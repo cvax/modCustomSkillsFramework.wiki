@@ -301,6 +301,6 @@ class PhxRage
 
 # Step 7. Program custom skill logic
 
-Congratulations! You have completed connecting your custom skill to the Custom Skill Framework. All that is left now is for you to create exciting new skills for Geralt :)
+Congratulations! You have completed connecting your custom skill to the Custom Skills Framework. All that is left now is for you to create exciting new skills for Geralt :)
 
-For complete examples of using this framework, please see my Reflex Blast and Phoenix Rage custom skills.
+For complete examples of using this framework, please see my [Reflex Blast](https://github.com/cvax/modReflexes) and [Phoenix Rage](https://github.com/cvax/modPhoenixRage) custom skills.

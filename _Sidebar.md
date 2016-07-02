@@ -9,3 +9,4 @@
   5. [String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
   6. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
   7. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
+* [Console Commands](/cvax/modCustomSkillsFramework/wiki/Console-Commands)
