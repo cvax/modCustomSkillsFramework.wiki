@@ -16,13 +16,13 @@ This guide is intended for developers. It will try and walk you through the step
 
 Though this framework tries to do as much for you as possible, there are still several things you as the developer need to finish on your own.
 
-1. [Bundle geralt_skills.xml with your new skills](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml)
-2. [Create icons for your skills](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-2-custom-icons)
-3. [Cooking your mod](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
-4. [Create custom Mod menu .xml to manage the skill](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
-5. [Hook up the String Definitions](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
-6. [Create custom key bindings](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
-7. [Program your skill's behavior logic](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
+1. [Bundle geralt_skills.xml with your new skills](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml)
+2. [Create icons for your skills](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-2-custom-icons)
+3. [Cooking your mod](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
+4. [Create custom Mod menu .xml to manage the skill](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
+5. [Hook up the String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
+6. [Create custom key bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
+7. [Program your skill's behavior logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
 
 
 

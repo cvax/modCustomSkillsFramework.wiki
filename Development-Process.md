@@ -1,10 +1,12 @@
 # Step 1. geralt_skills.xml
 
-geralt_skills.xml is where you will provide your new custom skill's definition for Witcher 3 to parse. 
+```geralt_skills.xml```, ```geralt_skills_ep1.xml``` (Heart of Stone), and ```geralt_skills_ep2.xml``` (Blood and Wine) are where Witcher 3 stores the definitions of Geralt's skills and abilities. You will provide your own custom skill's definition for Witcher 3 to parse in ```geralt_skills.xml``` to allow your skill to be used by all gamers, not just ones with the DLC expansions.
+
+Alternatively, you can also [mount your own .xml through a custom DLC](/cvax/modCustomSkillsFramework/wiki/DLC) to completely avoid potential conflicts with other custom skill mods. This technique is more involved, but yields the best compatibility results.
 
 ### Uncooked XML location
 
-To get to this file you will need to first follow the official [CDPR Mod Kit instructions](http://www.nexusmods.com/witcher3/news/12625/?) on uncooking the game. There will be two geralt_skills.xml and you will need to modify both of them.
+To get to the ```geralt_skills.xml``` file you will need to first follow the official [CDPR Mod Kit instructions](http://www.nexusmods.com/witcher3/news/12625/?) on uncooking the game. There will be two geralt_skills.xml and you will need to modify both of them.
 - ```gameplay\abilities\geralt_skills.xml```
 - ```gameplay\abilities_plus\geralt_skills.xml```
 
@@ -36,8 +38,10 @@ Inside ````<custom>```` ````<skills>```` ````<definitions def name="GeraltSkills
 | Attribute                          | Description                              |
 | ---------------------------------- | ---------------------------------------- |
 | skill_name                         | This is the ````name```` of your skill. **e.g.** ````magic_s25```` (Not the user-friendly name) |
-| requiredPointsSpent                | How many points needed to be spent inside this path before unlocking the ability for Geralt to learn this skill. Determines the relative row the skill is placed under in-game. |
+| requiredPointsSpent                | How many points needed to be spent inside this path before unlocking the ability for Geralt to learn this skill. Determines the relative row the skill is placed under in-game for Sign skills. |
 | maxLevel                           | Number of upgrades to the skill          |
+| priority                           | Determines which skill gets listed first when the requiredPointsSpent are the same |
+| guiPositionID                      | A referential tag for Witcher 3 to know where the skill is. Does not actually place the skill in the GUI position set here. The position count goes left to right, up to down. |
 | localisationName                   | Provide a unique key value if you plan to use W3Strings Encoder. Otherwise type in your skill name directly if you plan to use ````modCustomLocalizationFix```` |
 | localisationDescriptionNotAcquired | Tooltip description of skill when not learned yet. |
 | localisationDescription            | Tooltip description of skill when learned level 1. |
