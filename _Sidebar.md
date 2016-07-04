@@ -1,6 +1,5 @@
 * [Introduction](/cvax/modCustomSkillsFramework/wiki)
   1. [Process Overview](/cvax/modCustomSkillsFramework/wiki#process-overview)
-  2. [Limitations](/cvax/modCustomSkillsFramework/wiki#limitations)
 * [Development Process](/cvax/modCustomSkillsFramework/wiki/Development-Process)
   1. [geralt_skills.xml](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml)
   2. [DLC method](/cvax/modCustomSkillsFramework/wiki/DLC)

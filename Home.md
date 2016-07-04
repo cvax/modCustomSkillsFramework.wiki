@@ -24,9 +24,3 @@ Though this framework tries to do as much for you as possible, there are still s
 6. [Create custom key bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
 7. [Program your skill's behavior logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
 
-
-
-
-## Limitations
-
-This mod is currently intended for Sign skills. I am looking to expand this to support additional categories of skills in the future.
