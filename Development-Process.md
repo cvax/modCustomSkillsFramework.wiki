@@ -75,7 +75,7 @@ In addition to the Witcher 3 attributes, it is critical you also define the foll
 
 # Step 2. Custom icons
 
-Earlier in [geralt_skills.xml](https://github.com/cvax/modReflexes/wiki/Preset-Options#reflex-blast),  you linked up your ````<skill iconPath>```` attribute to a .png file. You will need to create a .png file for your icon and cook it into your mod with the mod kit.
+Earlier in [geralt_skills.xml](https://github.com/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml),  you linked up your ````<skill iconPath>```` attribute to a .png file. You will need to create a .png file for your icon and cook it into your mod with the mod kit.
 
 The ````iconPath```` path is linked to ````gui_new````. So for example, if your ````iconPath```` is ````icons\Skills\Signs\magic_s25.png```` that will be looking for a file in ````gui_new\icons\skills\signs````.
 
