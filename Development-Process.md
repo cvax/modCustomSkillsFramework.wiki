@@ -2,7 +2,7 @@
 
 ```geralt_skills.xml```, ```geralt_skills_ep1.xml``` (Heart of Stone), and ```geralt_skills_ep2.xml``` (Blood and Wine) are where Witcher 3 stores the definitions of Geralt's skills and abilities. You will provide your own custom skill's definition for Witcher 3 to parse in ```geralt_skills.xml``` to allow your skill to be used by all gamers, not just ones with the DLC expansions.
 
-Alternatively, you can also [mount your own .xml through a custom DLC](/cvax/modCustomSkillsFramework/wiki/DLC) to completely avoid potential conflicts with other custom skill mods. This technique is more involved, but yields the best compatibility results.
+Alternatively, you can also [mount your own .xml through a custom DLC](/cvax/modCustomSkillsFramework/wiki/DLC) to completely avoid potential conflicts with other custom skill mods. This technique is more involved, but yields the best compatibility results. Unfortunately though, it also has the side effect of adding an extra step for your users during installation.
 
 ### Uncooked XML location
 
