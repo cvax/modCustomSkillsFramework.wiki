@@ -1,4 +1,4 @@
-# Step 1. geralt_skills.xml
+# Step 1. ```geralt_skills.xml```
 
 ```geralt_skills.xml```, ```geralt_skills_ep1.xml``` (Heart of Stone), and ```geralt_skills_ep2.xml``` (Blood and Wine) are where Witcher 3 stores the definitions of Geralt's skills and abilities. You will provide your own custom skill's definition for Witcher 3 to parse in ```geralt_skills.xml``` to allow your skill to be used by all gamers, not just ones with the DLC expansions.
 
@@ -48,7 +48,7 @@ Inside ````<custom>```` ````<skills>```` ````<definitions def name="GeraltSkills
 | localisationDescriptionLevel2      | Tooltip description of skill when learned level 2. |
 | localisationDescriptionLevel3      | Tooltip description of skill when learned level 3. |
 | pathType_name                      | In-game tab of the Characters screen where the skill will be found on. Possible values: ````Alchemy````, ````Sword````, ````Signs````, ````Perks```` |
-| subpathType_name                   | Column which the skill will be placed under |
+| subpathType_name                   | Column which the skill will be placed under. Use the same ones as CDPR. |
 | iconPath                           | Path to your new icon. **e.g.** ````icons\Skills\Signs\magic_s25.png```` |
 
 In addition to the Witcher 3 attributes, it is critical you also define the following Custom Skills Framework attributes.
@@ -201,7 +201,52 @@ function StringDefinitionToEnum( s : string ) : name
 
 
 
-# Step 6. Key bindings
+# Step 6. ```playerTypes.ws```
+
+The Witcher 3 relies on a specific sequence in their skill and enum definitions to create the placement of the skills. You must adhere to these rules in order for your skill to be detected and processed correctly by Witcher 3 and Custom Skills Framework.
+
+### ```enum ESkill```
+
+| Skill Category | Placement                                |
+| -------------- | ---------------------------------------- |
+| Sword          | After ```S_Sword_s21```, before ```S_Magic_s01``` |
+| Signs          | After ```S_Magic_s20```, before ```S_UNUSED2``` |
+| Alchemy        | After ```S_Alchemy_s20```, before ```S_Skill_MAX``` |
+| Perks          | After ```S_Perk_22```, before ```S_Perk_MAX``` |
+
+
+
+In addition to an enum definition, you will also need to add your custom skill to two switch-cases.
+
+### ```function SkillNameToEnum(n : name) : ESkill```
+
+Replace ```##``` with an unused ID by CDPR or other custom skill mods. Please see the database for known IDs already in use.
+
+| Skill Category | Case (must use single quotes) | Return                     |
+| -------------- | ----------------------------- | -------------------------- |
+| Sword          | ```case 'sword_s##'```        | ```return S_Sword_s##```   |
+| Signs          | ```case 'magic_s##'```        | ```return S_Magic_s##```   |
+| Alchemy        | ```case 'alchemy_s##'```      | ```return S_Alchemy_s##``` |
+| Perks          | ```case 'perk_##'```          | ```return S_Perk_##```     |
+
+
+
+### ```function SkillEnumToName(s : ESkill) : name```
+
+Replace ```##``` with an unused ID by CDPR or other custom skill mods. Please see the database for known IDs already in use.
+
+| Skill Category | Case                     | Return (must use single quotes) |
+| -------------- | ------------------------ | ------------------------------- |
+| Sword          | ```case S_Sword_s##```   | ```return 'sword_s##'```        |
+| Signs          | ```case S_Magic_s##```   | ```return 'magic_s##'```        |
+| Alchemy        | ```case S_Alchemy_s##``` | ```return 'alchemy_s##'```      |
+| Perks          | ```case S_Perk_##```     | ```return 'perk_##'```          |
+
+
+
+
+
+# Step 7. Key bindings
 
 If your custom skill is a skill that needs the player to manually activate it, you might find yourself needing to create custom key bindings that your users will need to install. Custom Skills Framework does not provide any piping that helps you create these so you are free to create them however you want. For custom signs skills I recommend either creating a second alternate cast via modifier key or create a double-tap key binding.
 
@@ -303,7 +348,7 @@ class PhxRage
 
 
 
-# Step 7. Program custom skill logic
+# Step 8. Program custom skill logic
 
 Congratulations! You have completed connecting your custom skill to the Custom Skills Framework. All that is left now is for you to create exciting new skills for Geralt :)
 

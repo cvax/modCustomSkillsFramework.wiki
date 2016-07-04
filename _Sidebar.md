@@ -7,8 +7,10 @@
   4. [Cooking with Mod Kit](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
   5. [Mod menu XML](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
   6. [String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
-  7. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
-  8. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
+  7. [playerTypes.ws](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-playertypesws)
+  8. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-key-bindings)
+  9. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-8-program-custom-skill-logic)
 * [Console Commands](/cvax/modCustomSkillsFramework/wiki/Console-Commands)
 * [Change Log](/cvax/modCustomSkillsFramework/wiki/Change-Log)
+
 

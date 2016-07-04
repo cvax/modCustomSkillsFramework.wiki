@@ -21,6 +21,7 @@ Though this framework tries to do as much for you as possible, there are still s
 3. [Cooking your mod](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
 4. [Create custom Mod menu .xml to manage the skill](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
 5. [Hook up the String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
-6. [Create custom key bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-key-bindings)
-7. [Program your skill's behavior logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-program-custom-skill-logic)
+6. [Add your new skill to playerTypes.ws enum](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-playertypesws)
+7. [Create custom key bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-key-bindings)
+8. [Program your skill's behavior logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-8-program-custom-skill-logic)
 

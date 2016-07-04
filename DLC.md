@@ -61,4 +61,4 @@ Congratulations! After mounting our .XMLs, all we need to do now is pack the DLC
 
 # Example: dlcreflexes
 
-Find an example Mod Editor project for the DLC component of my modReflexes skill [here](dlcreflexes.rar). You can use it as a boilerplate template for your own DLC.
+Find an example Mod Editor project for the DLC component of my modReflexes skill [here](Files/dlcreflexes.rar). You can use it as a boilerplate template for your own DLC.
