@@ -10,7 +10,7 @@
   7. [playerTypes.ws](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-playertypesws)
   8. [Key Bindings](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-7-key-bindings)
   9. [Program custom skill logic](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-8-program-custom-skill-logic)
+* [Developer Resources](/cvax/modCustomSkillsFramework/wiki/Developer-Resources)
 * [Console Commands](/cvax/modCustomSkillsFramework/wiki/Console-Commands)
 * [Change Log](/cvax/modCustomSkillsFramework/wiki/Change-Log)
-
 
