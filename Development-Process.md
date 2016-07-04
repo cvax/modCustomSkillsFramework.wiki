@@ -18,7 +18,7 @@ This .xml consists mainly of ```<ability>``` and ```skill``` tags. To create you
 
 ### ```<ability>```
 
-If you scroll through the .xml you will find all the ```<ability>``` definitions of Geralt's skills placed inside a broader ```<abilities>``` tag. Inside this section you will add your own ```<ability>``` tag and choose your own ```name``` for your skill. This ```name``` is not your user-friendly name, but rather the ```CName``` object for your skill. You will also need to provide a ```<tags>``` that matches that name
+If you scroll through the .xml you will find all the ```<ability>``` definitions of Geralt's skills placed inside a broader ```<abilities>``` tag. Inside this section you will add your own ```<ability>``` tag and choose your own ```name``` for your skill. This ```name``` is not your user-friendly name, but rather the ```CName``` object for your skill. You will also need to provide a ```<tags>``` that matches that name. Be sure to check the [database](https://github.com/cvax/modCustomSkillsFramework#database-of-custom-skills) for names that are already in use and choose a unique one.
 
 ##### Ex: "magic_s25" is being used for the custom skill Reflex Blast
 
