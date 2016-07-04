@@ -18,7 +18,7 @@ Though this framework tries to do as much for you as possible, there are still s
 
 1. [Bundle geralt_skills.xml with your new skills](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-1-geralt_skillsxml)
 2. [Create icons for your skills](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-2-custom-icons)
-3. [Cooking your mod](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
+3. [Cook your mod](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-3-cooking-with-mod-kit)
 4. [Create custom Mod menu .xml to manage the skill](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-4-mod-menu-xml)
 5. [Hook up the String Definitions](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-5-string-definitions)
 6. [Add your new skill to playerTypes.ws enum](/cvax/modCustomSkillsFramework/wiki/Development-Process#step-6-playertypesws)
