@@ -11,6 +11,8 @@ To get to the ```geralt_skills.xml``` file you will need to first follow the off
 - ```gameplay\abilities_plus\geralt_skills.xml```
 
 
+Download: [Witcher 3 v1.22 vanilla geralt_skills.xml](Files/geralt_skills.xml_v1.22.rar)
+
 
 ## Adding new custom skill
 
